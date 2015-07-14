@@ -66,4 +66,4 @@
 5.  You should see the pending node requests, accept it.
 ![](https://github.com/OngOngoing/BubbleBee/blob/master/docs/imgs/pe-console4.jpg)
 
-6.  Now that Puppet agent is installed to your master and ready to run. it's time to create a [Puppet configuration](puppet-configuration.md).
+6.  Now that Puppet agent is installed to your master and ready to run. it's time to create a [Puppet configuration](Puppet-Configuration-Creation-Guide).
